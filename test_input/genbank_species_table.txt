@@ -1,0 +1,3 @@
+Rothia_mucilaginosa_1211RMUC	Rothia_mucilaginosa
+Rothia_sp_HMSC036D11	Rothia_dentocariosa
+Rothia_sp_HMSC066H02	Rothia_mucilaginosa
